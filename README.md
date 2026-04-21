@@ -1,7 +1,7 @@
 # tailwindcss-scroll-mask
 
 [![npm version](https://img.shields.io/npm/v/tailwindcss-scroll-mask.svg)](https://www.npmjs.com/package/tailwindcss-scroll-mask)
-[![license](https://img.shields.io/npm/l/tailwindcss-scroll-mask.svg)](./LICENSE)
+[![license](https://img.shields.io/npm/l/tailwindcss-scroll-mask?color=blue)](./LICENSE)
 
 Scroll-driven edge fade utilities for **Tailwind CSS v4**.
 

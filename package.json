@@ -1,6 +1,6 @@
 {
 	"name": "tailwindcss-scroll-mask",
-	"version": "0.0.2",
+	"version": "0.0.3",
 	"description": "Scroll-driven edge fade utilities for Tailwind CSS v4.",
 	"license": "MIT",
 	"author": "Carlos Ivanchuk <https://github.com/buhodev>",
