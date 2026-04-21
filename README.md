@@ -5,7 +5,7 @@
 
 Scroll-driven edge fade utilities for **Tailwind CSS v4**.
 
-[**Live demo**](https://play.tailwindcss.com/cLpCU5tzsg)
+[**Live demo**](https://play.tailwindcss.com/rKMrRdgba1)
 
 ## Install
 

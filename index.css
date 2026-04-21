@@ -1,6 +1,6 @@
 /* ----------------------------- Scroll Masking ----------------------------- */
 /* Based on: https://gist.github.com/linuz90/c5d095c4012beed1461781edc1f59db9
-    Composition pattern adapted from Tailwind 4's mask-* utilities: each side is
+    Composition pattern adapted from Tailwind CSS v4's mask-* utilities: each side is
     a separate gradient slot defaulting to identity, composed via mask-composite. */
 
 /* Per-side gradient slots — identity default means "this side does nothing" */
