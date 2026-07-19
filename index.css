@@ -95,11 +95,11 @@
 
 /* ------------------------------ Utilities ------------------------------ */
 
+/* mask-image is applied only where the scroll-driven animation can run: without
+	it the mask is fully opaque — no visual effect, but still a stacking context
+	and mask rasterization cost. */
+
 @utility scroll-mask {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-l-size: 1rem;
 	--tw-scroll-mask-r-size: 1rem;
 	--tw-scroll-mask-t-size: 1rem;
@@ -130,6 +130,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -147,10 +151,6 @@
 }
 
 @utility scroll-mask-* {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-l-size: --spacing(--value(integer));
 	--tw-scroll-mask-l-size: --value([length], [percentage], [*]);
 	--tw-scroll-mask-r-size: --spacing(--value(integer));
@@ -185,6 +185,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -202,10 +206,6 @@
 }
 
 @utility scroll-mask-x {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-l-size: 1rem;
 	--tw-scroll-mask-r-size: 1rem;
 	--tw-scroll-mask-l: linear-gradient(
@@ -222,6 +222,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -239,10 +243,6 @@
 }
 
 @utility scroll-mask-x-* {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-l-size: --spacing(--value(integer));
 	--tw-scroll-mask-l-size: --value([length], [percentage], [*]);
 	--tw-scroll-mask-r-size: --spacing(--value(integer));
@@ -261,6 +261,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -278,10 +282,6 @@
 }
 
 @utility scroll-mask-y {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-t-size: 1rem;
 	--tw-scroll-mask-b-size: 1rem;
 	--tw-scroll-mask-t: linear-gradient(
@@ -298,6 +298,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -315,10 +319,6 @@
 }
 
 @utility scroll-mask-y-* {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-t-size: --spacing(--value(integer));
 	--tw-scroll-mask-t-size: --value([length], [percentage], [*]);
 	--tw-scroll-mask-b-size: --spacing(--value(integer));
@@ -337,6 +337,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -354,10 +358,6 @@
 }
 
 @utility scroll-mask-l {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-l-size: 1rem;
 	--tw-scroll-mask-l: linear-gradient(
 		to right,
@@ -367,6 +367,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -384,10 +388,6 @@
 }
 
 @utility scroll-mask-l-* {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-l-size: --spacing(--value(integer));
 	--tw-scroll-mask-l-size: --value([length], [percentage], [*]);
 	--tw-scroll-mask-l: linear-gradient(
@@ -398,6 +398,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -415,10 +419,6 @@
 }
 
 @utility scroll-mask-r {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-r-size: 1rem;
 	--tw-scroll-mask-r: linear-gradient(
 		to left,
@@ -428,6 +428,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -445,10 +449,6 @@
 }
 
 @utility scroll-mask-r-* {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-r-size: --spacing(--value(integer));
 	--tw-scroll-mask-r-size: --value([length], [percentage], [*]);
 	--tw-scroll-mask-r: linear-gradient(
@@ -459,6 +459,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -476,10 +480,6 @@
 }
 
 @utility scroll-mask-t {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-t-size: 1rem;
 	--tw-scroll-mask-t: linear-gradient(
 		to bottom,
@@ -489,6 +489,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -506,10 +510,6 @@
 }
 
 @utility scroll-mask-t-* {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-t-size: --spacing(--value(integer));
 	--tw-scroll-mask-t-size: --value([length], [percentage], [*]);
 	--tw-scroll-mask-t: linear-gradient(
@@ -520,6 +520,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -537,10 +541,6 @@
 }
 
 @utility scroll-mask-b {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-b-size: 1rem;
 	--tw-scroll-mask-b: linear-gradient(
 		to top,
@@ -550,6 +550,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
@@ -567,10 +571,6 @@
 }
 
 @utility scroll-mask-b-* {
-	mask-image:
-		var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
-        var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
-	mask-composite: intersect;
 	--tw-scroll-mask-b-size: --spacing(--value(integer));
 	--tw-scroll-mask-b-size: --value([length], [percentage], [*]);
 	--tw-scroll-mask-b: linear-gradient(
@@ -581,6 +581,10 @@
 	);
 	@media (prefers-reduced-motion: no-preference) {
 		@supports (animation-timeline: scroll()) {
+			mask-image:
+				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
+				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
+			mask-composite: intersect;
 			animation:
 				tw-scroll-mask-l-in linear both,
 				tw-scroll-mask-r-out linear both,
