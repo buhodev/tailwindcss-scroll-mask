@@ -78,6 +78,14 @@
 		scroll(self block);
 }
 
+/* Shared animation set — the four edge keyframes, one per mask side */
+@property --tw-scroll-mask-animations {
+	syntax: '*';
+	inherits: false;
+	initial-value: tw-scroll-mask-l-in linear both, tw-scroll-mask-r-out linear both,
+		tw-scroll-mask-t-in linear both, tw-scroll-mask-b-out linear both;
+}
+
 /* Per-side single-purpose animations: l/t fade in at scroll start;
     r/b fade out at scroll end. animation-range uses lengths so the transition
     zone always equals --scroll-mask-{side}-size, regardless of scroll length. */
@@ -143,11 +151,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -197,11 +201,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -233,11 +233,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -271,11 +267,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -307,11 +299,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -345,11 +333,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -374,11 +358,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -404,11 +384,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -433,11 +409,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -463,11 +435,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -492,11 +460,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -522,11 +486,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -551,11 +511,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
@@ -581,11 +537,7 @@
 				var(--tw-scroll-mask-l), var(--tw-scroll-mask-r),
 				var(--tw-scroll-mask-t), var(--tw-scroll-mask-b);
 			mask-composite: intersect;
-			animation:
-				tw-scroll-mask-l-in linear both,
-				tw-scroll-mask-r-out linear both,
-				tw-scroll-mask-t-in linear both,
-				tw-scroll-mask-b-out linear both;
+			animation: var(--tw-scroll-mask-animations);
 			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
