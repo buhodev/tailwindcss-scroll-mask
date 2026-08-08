@@ -69,6 +69,15 @@
 	initial-value: 0px;
 }
 
+/* Shared timeline list — every utility animates the four edge keyframes
+    against the element's own inline and block scroll timelines */
+@property --tw-scroll-mask-timelines {
+	syntax: '*';
+	inherits: false;
+	initial-value: scroll(self inline), scroll(self inline), scroll(self block),
+		scroll(self block);
+}
+
 /* Per-side single-purpose animations: l/t fade in at scroll start;
     r/b fade out at scroll end. animation-range uses lengths so the transition
     zone always equals --scroll-mask-{side}-size, regardless of scroll length. */
@@ -139,8 +148,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -194,8 +202,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -231,8 +238,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -270,8 +276,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -307,8 +312,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -346,8 +350,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -376,8 +379,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -407,8 +409,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -437,8 +438,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -468,8 +468,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -498,8 +497,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -529,8 +527,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -559,8 +556,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
@@ -590,8 +586,7 @@
 				tw-scroll-mask-r-out linear both,
 				tw-scroll-mask-t-in linear both,
 				tw-scroll-mask-b-out linear both;
-			animation-timeline:
-				scroll(self inline), scroll(self inline), scroll(self block), scroll(self block);
+			animation-timeline: var(--tw-scroll-mask-timelines);
 			animation-range:
 				0 var(--tw-scroll-mask-l-size),
 				calc(100% - var(--tw-scroll-mask-r-size)) 100%,
